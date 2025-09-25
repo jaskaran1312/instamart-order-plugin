@@ -1,0 +1,2 @@
+export const WEBHOOK_URL = 'https://autom8-jaskaran.app.n8n.cloud/webhook/806b514f-b38e-4b3c-bdaf-39e57ac29215';   
+export const DEV_WEBHOOK_URL = 'https://autom8-jaskaran.app.n8n.cloud/webhook-test/806b514f-b38e-4b3c-bdaf-39e57ac29215';

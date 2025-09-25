@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instamart Order Processor</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛒 Instamart Order Processor</h1>
+        </div>
+        
+        <div class="form-section">
+            <div id="credentialsSection" class="credentials-section" style="display: none;">
+                <h3>🔐 Webhook Credentials</h3>
+                <div class="input-group">
+                    <label for="webhookUsername">Username:</label>
+                    <input type="text" id="webhookUsername" placeholder="Enter webhook username">
+                </div>
+                <div class="input-group">
+                    <label for="webhookPassword">Password:</label>
+                    <input type="password" id="webhookPassword" placeholder="Enter webhook password">
+                </div>
+                <button id="saveCredentialsBtn" class="btn btn-primary">
+                    💾 Save Credentials
+                </button>
+            </div>
+            
+            <div class="input-group">
+                <label for="orderDate">Order Date:</label>
+                <input type="date" id="orderDate" required>
+            </div>
+            
+            <div class="button-group">
+                <button id="extractBtn" class="btn btn-primary">
+                    📋 Extract Items from Gmail
+                </button>
+                <button id="sendBtn" class="btn btn-success" disabled>
+                    📤 Send to Webhook
+                </button>
+            </div>
+        </div>
+        
+        <div class="status-section">
+            <div id="status" class="status-message"></div>
+            <div id="itemCount" class="item-count"></div>
+        </div>
+        
+        <div class="preview-section">
+            <h3>Extracted Items Preview:</h3>
+            <div id="itemsPreview" class="items-preview"></div>
+        </div>
+        
+        <div class="instructions">
+            <h4>How to use:</h4>
+            <ol>
+                <li>Open Gmail and navigate to your Instamart order email</li>
+                <li>Enter the order date above</li>
+                <li>Click "Extract Items from Gmail"</li>
+                <li>Review the extracted items</li>
+                <li>Click "Send to Webhook" to process</li>
+            </ol>
+        </div>
+    </div>
+    
+    <script type="module" src="popup.js"></script>
+</body>
+</html>
